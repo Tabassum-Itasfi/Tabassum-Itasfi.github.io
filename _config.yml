@@ -23,7 +23,7 @@ repository               : "Tabassum-Itasfi/Tabassum-Itasfi.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "profile.png"
+  avatar           : "Tabassum.jpeg"
   name             : "Tabassum Islam Tasfi"
   pronouns         : # example: "she/her"  
   bio              : "Environmental scientist using satellite data to study urban climate and river change."
