@@ -1,11 +1,6 @@
 ---
 title: "Mapping a Vanishing River: Titas in Fiction and Satellite Imagery"
-excerpt: "Titas River water extent change from Landsat and Sentinel MNDWI, read alongside Adwaita Mallabarman's novel."
-collection: portfolio
----
-
-**Status:** Conference paper (ongoing).
-
+- **Mapping a Vanishing River** — Titas River change from Landsat and Sentinel imagery, read alongside Adwaita Mallabarman's novel. *Conference paper (ongoing).*
 ## The problem
 The Titas River in eastern Bangladesh has shrunk over recent decades. Adwaita Mallabarman's novel *Titash Ekti Nadir Naam* records the river and its fishing community in the 1950s. No study has set that literary record beside satellite evidence.
 
