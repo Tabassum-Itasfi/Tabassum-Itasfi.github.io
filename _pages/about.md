@@ -21,7 +21,7 @@ I hold a B.Sc. in Environmental Science from Bangladesh University of Profession
 ## Current work
 
 - **Quantifying the Nighttime Heat Trap** — Sky View Factor thresholds and nighttime land surface temperature in Dhaka and Khulna districts (2015–2025). *Manuscript in preparation.*
-- **Mapping a Vanishing River** — Titas River change from Landsat and Sentinel imagery, read alongside Adwaita Mallabarman's novel. *Conference paper.*
+- **Mapping a Vanishing River** — Titas River change from Landsat and Sentinel imagery, read alongside Adwaita Mallabarman's novel. *Conference paper (ongoing).*
 
 ## Skills
 
