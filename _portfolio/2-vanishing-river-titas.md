@@ -4,7 +4,7 @@ excerpt: "Titas River water extent change from Landsat and Sentinel MNDWI, read 
 collection: portfolio
 ---
 
-**Status:** Conference paper.
+**Status:** Conference paper (On-Going)
 
 ## The problem
 The Titas River in eastern Bangladesh has shrunk over recent decades. Adwaita Mallabarman's novel *Titash Ekti Nadir Naam* records the river and its fishing community in the 1950s. No study has set that literary record beside satellite evidence.
